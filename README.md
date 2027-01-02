@@ -1,5 +1,9 @@
 # Multimodal Research Agent Brief Skill for Gemini
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A multimodal research agent brief skill for Gemini that briefs a multimodal research agent combining text, image, audio, and document evidence.
 
 This multimodal research agent brief is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable multimodal research agent brief workflow instead of improvising each time.
